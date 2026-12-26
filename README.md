@@ -88,7 +88,11 @@ Rendered on Godot 4.5.1, Windows, NVIDIA, with the Forward+, Mobile and Compatib
 
 ## Demo
 
-Open the repository as a Godot project and run it.
+Clone the repository, open it as a Godot project and run it. The ZIP download contains only the add-on, without the demo.
+
+```sh
+git clone https://github.com/jurabekkalmanbekov-jpg/solar-car-shaders.git
+```
 
 | Input | Action |
 | --- | --- |
