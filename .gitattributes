@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.scn binary
+*.jpg binary
+
+# Asset Library downloads contain only the add-on.
+/demo export-ignore
+/docs export-ignore
+/project.godot export-ignore
+/icon.svg export-ignore
+/icon.svg.import export-ignore
+/README.md export-ignore
+/LICENSE export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore

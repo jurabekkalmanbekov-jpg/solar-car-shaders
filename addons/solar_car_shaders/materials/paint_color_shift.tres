@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://addons/solar_car_shaders/shaders/car_paint.gdshader" id="1_vby1o"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_vby1o")
+shader_parameter/base_color = Color(0.02, 0.45, 0.5, 1)
+shader_parameter/metallic = 0.65
+shader_parameter/roughness = null
+shader_parameter/flake_amount = null
+shader_parameter/flakes_per_meter = null
+shader_parameter/shift_color = Color(0.42, 0.03, 0.62, 1)
+shader_parameter/shift_amount = 1.0
+shader_parameter/clear_coat = null
+shader_parameter/clear_coat_roughness = null
+shader_parameter/stripe_amount = null
+shader_parameter/stripe_color = null
+shader_parameter/stripe_offset = null
+shader_parameter/stripe_width = null
+shader_parameter/rain_beads = null

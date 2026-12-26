@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://addons/solar_car_shaders/shaders/hex_grille.gdshader" id="1_yd50g"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_yd50g")
+shader_parameter/frame_color = null
+shader_parameter/hole_color = null
+shader_parameter/cells_per_meter = null
+shader_parameter/frame_width = null
+shader_parameter/metallic = null
+shader_parameter/roughness = null

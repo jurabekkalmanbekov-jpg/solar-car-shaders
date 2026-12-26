@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://addons/solar_car_shaders/shaders/car_glass.gdshader" id="1_2pxw0"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_2pxw0")
+shader_parameter/tint = null
+shader_parameter/opacity = null
+shader_parameter/roughness = null
+shader_parameter/rain_beads = null
+shader_parameter/beads_per_meter = null
+shader_parameter/heater_wires = true
+shader_parameter/heater_wire_count = null

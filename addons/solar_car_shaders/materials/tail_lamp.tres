@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://addons/solar_car_shaders/shaders/lamp.gdshader" id="1_xcfqw"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_xcfqw")
+shader_parameter/faces_negative_z = null
+shader_parameter/mirror_x = null
+shader_parameter/radius = null
+shader_parameter/lamp_count = null
+shader_parameter/lamps = null
+shader_parameter/housing_depth = null
+shader_parameter/lean = null
+shader_parameter/light_color = Color(1, 0.05, 0.02, 1)
+shader_parameter/glass_color = Color(1, 0.16, 0.12, 1)
+shader_parameter/power = 1.0
+shader_parameter/running_power = 2.4
+shader_parameter/halo = 0.75
+shader_parameter/bulb = true
+shader_parameter/fluting = null
+shader_parameter/light_guide = null
+shader_parameter/guide_points = null

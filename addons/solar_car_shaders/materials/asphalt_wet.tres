@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://addons/solar_car_shaders/shaders/wet_asphalt.gdshader" id="1_3jijw"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_3jijw")
+shader_parameter/base_color = null
+shader_parameter/texture_scale = null
+shader_parameter/aggregate = null
+shader_parameter/dry_roughness = null
+shader_parameter/wetness = 1.0
+shader_parameter/puddles = null
+shader_parameter/puddle_size = null
+shader_parameter/rain_ripples = 1.0

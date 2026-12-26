@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://addons/solar_car_shaders/shaders/car_paint.gdshader" id="1_ia3qb"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_ia3qb")
+shader_parameter/base_color = null
+shader_parameter/metallic = null
+shader_parameter/roughness = null
+shader_parameter/flake_amount = null
+shader_parameter/flakes_per_meter = null
+shader_parameter/shift_color = null
+shader_parameter/shift_amount = null
+shader_parameter/clear_coat = null
+shader_parameter/clear_coat_roughness = null
+shader_parameter/stripe_amount = null
+shader_parameter/stripe_color = null
+shader_parameter/stripe_offset = null
+shader_parameter/stripe_width = null
+shader_parameter/rain_beads = null
